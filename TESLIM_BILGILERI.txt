@@ -1,0 +1,38 @@
+ENVANTER YONETIM SISTEMI - FINAL TESLIM BILGILERI
+
+Calistirilacak dosya:
+ENVANTER_YONETIM_SISTEMI_FINAL.py
+
+Calistirma komutu:
+python ENVANTER_YONETIM_SISTEMI_FINAL.py
+
+Varsayilan giris bilgileri:
+Kullanici adi: admin
+Sifre: 1234
+
+Veritabani:
+Program ilk acilista ayni klasorde envanter_yonetim_pro.db dosyasini otomatik olusturur.
+
+Eklenen baslica ozellikler:
+- Modern Tkinter arayuzu, kategori kartlari ve tablo gorunumu
+- Donanim, yazilim, personel, sistem ve fiziksel mekan envanteri
+- Varlik grubu kodlari, varlik grubu adlari ve envanter sayilari
+- SQLite ile kalici veri kaydi
+- Ekleme, silme, guncelleme, temizleme ve arama islemleri
+- CSV/Excel aktarim ve ice aktarma destegi
+- Veritabani yedekleme
+- Denetim kaydi/audit log
+- Rol bazli yetki yapisi
+- Risk Analizi ekrani: uyumluluk skoru, hedef aciklari, eksik alanlar, gecmis lisanslar
+- Risk Analizi HTML raporu cikarma
+- Secili kayit icin detay penceresi
+- Secili kaydi otomatik yeni varlik koduyla kopyalama
+- Risk seviyesine gore renkli tablo satirlari
+- Canli arama: yazdikca liste filtreleme
+- Sifrelerin acik metin tutulmamasi, PBKDF2 hash + salt kullanimi
+- Hatali giris sayaci ve gecici kilitleme onlemi
+- Parametreli SQL sorgulari ile SQL injection riskini azaltma
+- Yerel uretilen JPG/PNG gorseller ve kaynak notu
+
+Not:
+Internet erisimi her ortamda garanti olmadigi icin uygulama dis bagimliligi azaltacak sekilde hazirlandi. Pillow ve openpyxl yuklu degilse program yine acilir; sadece gorsel/Excel ozellikleri sinirli calisir.

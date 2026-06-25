@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local database and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+backups/
+
+# Exported reports / local outputs
+*.html
+*.csv
+*.xlsx
+exports/
+reports/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

@@ -1,0 +1,5 @@
+İnternet kaynakları araştırıldı. Çalışma alanında dış ağ indirmesi engellendiği için uygulamada kullanılan JPG/PNG görseller yerelde üretildi.
+
+- Wikimedia Commons - Server Room, no known copyright restrictions: https://commons.wikimedia.org/wiki/File:Server_Room_-_DPLA_-_bcc07e65dc17d8acad1f6f5f1ae9e4a8.jpg
+- Wikimedia Commons - Lock Icon.svg, public domain simple geometry: https://commons.wikimedia.org/wiki/File:Lock_Icon.svg
+- Wikimedia Commons - Padlock.svg, CC0 public domain dedication: https://commons.wikimedia.org/wiki/File:Padlock.svg

@@ -1,0 +1,39 @@
+EYS PRO - ENVANTER YÖNETİM SİSTEMİ
+
+Çalıştırma:
+1. envanteri_baslat_gelismis.bat dosyasına çift tıklayın.
+2. Giriş bilgileri: admin / 1234
+3. İlk girişten sonra Güvenlik Merkezi ekranından şifreyi değiştirin.
+
+Final dosyaları:
+- envanter_yonetim_sistemi_pro.py
+- envanteri_baslat_gelismis.bat
+- envanter_yonetim_pro.db
+- assets klasörü
+
+Özellikler:
+- Modern masaüstü arayüz
+- 5 modül: Donanım, Yazılım, Personel, Sistem, Fiziksel Mekan
+- Ekle, sil, güncelle, ara, listele
+- Excel XLSX ve CSV içe/dışa aktarma
+- Kategori bazlı rapor ve lisans bitiş uyarıları
+- Risk Analizi paneli, uyumluluk skoru ve HTML rapor çıktısı
+- Kayıt detay penceresi, kayıt kopyalama, canlı arama ve risk renkleri
+- Veritabanı yedekleme
+- İşlem logları ve kullanıcı yönetimi
+
+Güvenlik:
+- Salt'lı PBKDF2-HMAC-SHA256 şifre hashleme
+- Parametreli SQL sorguları
+- Hatalı giriş sayacı ve hesap kilitleme
+- Rol bazlı yetkilendirme
+- Audit log kaydı
+- Tarih ve varlık kodu doğrulama
+
+Görseller:
+İnternet görsel indirme denendi fakat bu çalışma alanında dış ağ indirmesi engellendi.
+Bu nedenle uygulama için yerelde JPG/PNG görseller üretildi.
+Araştırılan kaynaklar:
+- Wikimedia Commons - Server Room, no known copyright restrictions: https://commons.wikimedia.org/wiki/File:Server_Room_-_DPLA_-_bcc07e65dc17d8acad1f6f5f1ae9e4a8.jpg
+- Wikimedia Commons - Lock Icon.svg, public domain simple geometry: https://commons.wikimedia.org/wiki/File:Lock_Icon.svg
+- Wikimedia Commons - Padlock.svg, CC0 public domain dedication: https://commons.wikimedia.org/wiki/File:Padlock.svg
